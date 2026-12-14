@@ -33,5 +33,20 @@ keys = [
     [      "x",     "f10",     "1",       "w",   "pgdn",   "f11",    "f9",   "f12"  ]  # 15
 ]
 ```
+### Ribbon Cable Pinout
+```
+r - row pin ( 16 pins numbered 0 - 15 )
+c - col pin (  8 pins numbered 0 -  7 )
+l - led pin ( 2 for red, 2 for green )
+
+ r  r  r  r  r  r  l  l  l  l  r  r  r  r  r  r  r  r  c  c  c  c  c  c  c  c  r  r
+                   -  +  +  -              1  1  1  1                          1  1
+ 0  1  2  3  4  5   red   grn  6  7  8  9  0  1  2  3  0  1  2  3  4  5  6  7  4  5
+
+ 1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28
+
+Note:  The breakout board I am using has too additional unused thru holes and unfortunately, the numbering of the breakout header includes these two pins.  For this reason, the breakout numbering is 2 higher than the cable numbering, so the used breakout pins are 3 - 30 corresponding to 1 - 28 for the actual cable.
+```
+
 
 
