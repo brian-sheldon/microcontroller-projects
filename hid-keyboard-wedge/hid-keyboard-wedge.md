@@ -12,6 +12,7 @@ Dec. 13, 2026:
 - Note: One issue I had not realized was that this keyboard does not lshave anti-ghosting diodes.  Most of the time, this is not an issue, but I would prefer to put work into a keyboard with all the features I would want.  But for now, I will continue.
 - Following is the key matrix for the keyboard
 
+```
 keys = [
     #      0          1         2         3         4        5        6       7
     [   "lalt",        "",     "a",        "",       "",      "",      "",  "ralt"  ], #  0
@@ -31,5 +32,6 @@ keys = [
     [       "",        "",      "",    "ctrl",       "",      "",      "",      ""  ], # 14
     [      "x",     "f10",     "1",       "w",   "pgdn",   "f11",    "f9",   "f12"  ]  # 15
 ]
+```
 
 
