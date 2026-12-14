@@ -45,7 +45,7 @@ l - led pin ( 2 for red, 2 for green )
 
  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28
 
-Note:  The breakout board I am using has too additional unused thru holes and unfortunately, the numbering of the breakout header includes these two pins.  For this reason, the breakout numbering is 2 higher than the cable numbering, so the used breakout pins are 3 - 30 corresponding to 1 - 28 for the actual cable.
+Note:  The breakout board I am using has two additional unused thru holes and unfortunately, the numbering of the breakout header includes these two pins.  For this reason, the breakout numbering is 2 higher than the cable numbering, so the used breakout pins are 3 - 30 corresponding to 1 - 28 for the actual cable.
 ```
 
 
